@@ -19,3 +19,15 @@ npm install
 Create a .env file with MONGO_URI.
 
 node server.js
+## Bonus: Cloud Deployment
+
+The backend is deployed on Railway and connected
+to MongoDB Atlas.
+
+### Live API
+
+https://webdevelopmentlabsasu-production.up.railway.app/courses
+
+### Health Check
+
+https://webdevelopmentlabsasu-production.up.railway.app/api/health
