@@ -10,6 +10,8 @@ router.post("/", async (req, res) => {
 
 // Get all courses
 router.get("/", async (req, res) => {
+    res.setHeader("Access-Control-Allow-Origin", "*");
+
     const courses = await Course.find();
     res.json(courses);
 });
